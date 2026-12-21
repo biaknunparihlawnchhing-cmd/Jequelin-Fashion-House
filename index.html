@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JEQUELIN FASHION HOUSE — Bawm & Mizo Puan Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    bKash Personal: <strong>01828743098</strong> · WhatsApp / Call: <strong>01576535042</strong> · Nationwide Delivery
+  </div>
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="#">
+        <img class="brand-logo" src="logo.jpeg" alt="JEQUELIN FASHION HOUSE logo" onerror="this.style.display='none';" />
+        <div>
+          <div class="brand-name">JEQUELIN FASHION HOUSE</div>
+          <div class="brand-tag">Tradition. Style. Elegance.</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#catalog">Collection</a>
+        <a href="#about">About</a>
+        <a href="https://www.facebook.com/share/1E8LLaENUE/" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-wa" href="https://wa.me/8801576535042" target="_blank" rel="noopener">WhatsApp</a>
+        <button class="btn btn-primary" onclick="openDrawer()">Bag (<span id="cartCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-card">
+      <div>
+        <div class="eyebrow">Bawm Puan · Mizo Puanchei · Thilchhah</div>
+        <h1>Handwoven Heritage for Everyday & Festive Grace</h1>
+        <p class="hero-sub">
+          Explore 32 curated pieces across single Puans, fringed shawl sets, kids traditional sets,
+          ceremonial Puan Ropui, tailored top combos, and heirloom Thilchhah & Kuttah weaves.
+        </p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#catalog">Shop 32 Designs</a>
+        <a class="btn" href="https://www.facebook.com/share/1E8LLaENUE/" target="_blank" rel="noopener">Facebook Page</a>
+      </div>
+    </div>
+
+    <aside class="hero-side" id="about">
+      <div class="hero-logo-box">
+        <img src="logo.jpeg" alt="JEQUELIN FASHION HOUSE" onerror="this.style.display='none';" />
+        <div>
+          <div class="eyebrow" style="color:var(--accent);margin:0;">Official Storefront</div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:700;">JEQUELIN FASHION HOUSE</div>
+        </div>
+      </div>
+      <ul class="meta-list">
+        <li><strong>WhatsApp / Phone:</strong> 01576535042</li>
+        <li><strong>bKash Number:</strong> 01828743098</li>
+        <li><strong>Delivery:</strong> ৳80 Chattogram/Bandarban · ৳130 Outside</li>
+        <li><strong>Photo Setup:</strong> Save cleaned photos as <code>images/p1.jpg</code>–<code>images/p32.jpg</code></li>
+      </ul>
+    </aside>
+  </section>
+
+  <section class="section" id="catalog">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow" style="color:var(--accent);margin:0;">Curated Catalog</div>
+        <h2>Puan & Traditional Sets</h2>
+      </div>
+      <div id="resultCount" style="color:var(--muted);font-size:0.92rem;">32 items</div>
+    </div>
+
+    <div class="toolbar">
+      <button class="chip active" data-cat="all">All (32)</button>
+      <button class="chip" data-cat="single">Single Puan (৳3,000)</button>
+      <button class="chip" data-cat="shawl">Shawl Sets (৳3,500)</button>
+      <button class="chip" data-cat="kids">Kids Sets (৳3,500)</button>
+      <button class="chip" data-cat="heritage">Puan Ropui / Zehkim (৳5,000)</button>
+      <button class="chip" data-cat="combo">Puan + Top Combos (৳6,000)</button>
+      <button class="chip" data-cat="premium">Premium (৳7,000)</button>
+      <input class="search-input" id="searchInput" type="search" placeholder="Search color, size, style..." />
+      <select class="sort-select" id="sortSelect">
+        <option value="default">Sort: Featured</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+      </select>
+    </div>
+
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer(event)">
+    <aside class="drawer" onclick="event.stopPropagation()">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.7rem;">Your Bag</h3>
+        <button class="btn btn-sm" onclick="closeDrawer()">Close</button>
+      </div>
+      <div id="cartItems" style="display:grid;gap:10px;"></div>
+      <div style="border-top:1px solid var(--border);padding-top:12px;display:grid;gap:6px;font-size:0.92rem;">
+        <div style="display:flex;justify-content:space-between;"><span>Subtotal</span><strong id="subtotalText">৳0</strong></div>
+        <div style="display:flex;justify-content:space-between;"><span>Delivery</span><strong id="deliveryText">৳0</strong></div>
+        <div style="display:flex;justify-content:space-between;font-size:1.08rem;"><span>Total</span><strong id="totalText">৳0</strong></div>
+      </div>
+      <form class="form-grid" id="orderForm">
+        <select id="deliveryZone">
+          <option value="inside">Chattogram / Bandarban (৳80)</option>
+          <option value="outside">Dhaka & Nationwide (৳130)</option>
+        </select>
+        <input id="custName" type="text" required placeholder="Full Name" />
+        <input id="custPhone" type="tel" required placeholder="Mobile / WhatsApp Number" />
+        <input id="custAddress" type="text" required placeholder="Full Delivery Address" />
+        <select id="paymentMethod">
+          <option value="Cash on Delivery">Cash on Delivery</option>
+          <option value="bKash (01828743098)">bKash Send Money (01828743098)</option>
+        </select>
+        <input id="trxId" type="text" placeholder="bKash TrxID (if paid in advance)" />
+        <button class="btn btn-wa" type="submit">Confirm Order via WhatsApp</button>
+      </form>
+    </aside>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal(event)">
+    <div class="modal" id="modalContent" onclick="event.stopPropagation()"></div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h3>JEQUELIN FASHION HOUSE</h3>
+        <p>Tradition. Style. Elegance. Handwoven Bawm & Mizo Puan collections.</p>
+      </div>
+      <div>
+        <h3>Contact & Payment</h3>
+        <p>WhatsApp / Call: 01576535042<br>bKash: 01828743098</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <p><a href="https://www.facebook.com/share/1E8LLaENUE/" target="_blank" rel="noopener">Facebook Page</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
