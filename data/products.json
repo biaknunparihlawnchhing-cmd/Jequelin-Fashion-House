@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "name": "Olive Green Thilchhah Puan",
+    "category": "single",
+    "price": 3000,
+    "color": "Olive Green",
+    "size": "Standard",
+    "image": "images/p1.jpg",
+    "desc": "Traditional handwoven olive green Bawm Puan with fine border detailing."
+  },
+  {
+    "id": 2,
+    "name": "Teal Bloom Puan",
+    "category": "single",
+    "price": 3000,
+    "color": "Teal",
+    "size": "Standard",
+    "image": "images/p2.jpg",
+    "desc": "Rich teal traditional Puan suitable for festive and daily wear."
+  },
+  {
+    "id": 3,
+    "name": "Cream Rose Border Puan",
+    "category": "single",
+    "price": 3000,
+    "color": "Cream",
+    "size": "Standard",
+    "image": "images/p3.jpg",
+    "desc": "Soft cream Puan featuring delicate woven rose-inspired borders."
+  },
+  {
+    "id": 4,
+    "name": "Peach Rose Puan",
+    "category": "single",
+    "price": 3000,
+    "color": "Peach",
+    "size": "Standard",
+    "image": "images/p4.jpg",
+    "desc": "Warm peach handloom Puan crafted for graceful drape."
+  },
+  {
+    "id": 5,
+    "name": "Mint Floral Puan",
+    "category": "single",
+    "price": 3000,
+    "color": "Mint Green",
+    "size": "Standard",
+    "image": "images/p5.jpg",
+    "desc": "Fresh mint green Puan with subtle traditional motifs."
+  },
+  {
+    "id": 6,
+    "name": "Obsidian Poppy Puan",
+    "category": "single",
+    "price": 3000,
+    "color": "Black",
+    "size": "Standard",
+    "image": "images/p6.jpg",
+    "desc": "Deep black Puan accented with bold heritage weave motifs."
+  },
+  {
+    "id": 7,
+    "name": "Midnight Border Puan (Size 70)",
+    "category": "single",
+    "price": 3000,
+    "color": "Black",
+    "size": "Size 70",
+    "image": "images/p7.jpg",
+    "desc": "Classic black Puan in Size 70 with crisp contrast borders."
+  },
+  {
+    "id": 8,
+    "name": "Crimson Heritage Puan",
+    "category": "single",
+    "price": 3000,
+    "color": "Red",
+    "size": "Standard",
+    "image": "images/p8.jpg",
+    "desc": "Vibrant crimson heritage Puan for celebrations and gatherings."
+  },
+  {
+    "id": 9,
+    "name": "Ivory Puan & Shawl Set",
+    "category": "shawl",
+    "price": 3500,
+    "color": "Ivory",
+    "size": "Standard Set",
+    "image": "images/p9.jpg",
+    "desc": "Matched ivory Puan paired with a fringed handwoven shawl."
+  },
+  {
+    "id": 10,
+    "name": "Mustard Puan & Shawl Set",
+    "category": "shawl",
+    "price": 3500,
+    "color": "Mustard Brown",
+    "size": "Standard Set",
+    "image": "images/p10.jpg",
+    "desc": "Earthy mustard brown Puan and shawl set with traditional trim."
+  },
+  {
+    "id": 11,
+    "name": "Black Puan & Shawl Set",
+    "category": "shawl",
+    "price": 3500,
+    "color": "Black",
+    "size": "Standard Set",
+    "image": "images/p11.jpg",
+    "desc": "Timeless black Puan and shawl duo for formal occasions."
+  },
+  {
+    "id": 12,
+    "name": "Sage Puan & Shawl Set",
+    "category": "shawl",
+    "price": 3500,
+    "color": "Sage Green",
+    "size": "Standard Set",
+    "image": "images/p12.jpg",
+    "desc": "Calming sage green Puan and shawl ensemble."
+  },
+  {
+    "id": 13,
+    "name": "Kids Red-Green Stripe Set",
+    "category": "kids",
+    "price": 3500,
+    "color": "Red / White / Green",
+    "size": "Kids",
+    "image": "images/p13.jpg",
+    "desc": "Comfortable kids traditional striped set for cultural events."
+  },
+  {
+    "id": 14,
+    "name": "Kids Monochrome Maze Set",
+    "category": "kids",
+    "price": 3500,
+    "color": "Black / White",
+    "size": "Kids",
+    "image": "images/p14.jpg",
+    "desc": "Graphic black-and-white kids traditional outfit."
+  },
+  {
+    "id": 15,
+    "name": "Kids Diamond Motif Set",
+    "category": "kids",
+    "price": 3500,
+    "color": "Black / White / Red",
+    "size": "Kids",
+    "image": "images/p15.jpg",
+    "desc": "Kids traditional set featuring bold diamond weave patterns."
+  },
+  {
+    "id": 16,
+    "name": "Kids Stripe Set (Tums)",
+    "category": "kids",
+    "price": 3500,
+    "color": "Red / Gold / Black",
+    "size": "Kids",
+    "image": "images/p16.jpg",
+    "desc": "Festive kids striped set in red, gold, and black."
+  },
+  {
+    "id": 17,
+    "name": "Kids Festival Stripe Set",
+    "category": "kids",
+    "price": 3500,
+    "color": "Multicolor",
+    "size": "Kids",
+    "image": "images/p17.jpg",
+    "desc": "Playful multicolor kids traditional set for holidays."
+  },
+  {
+    "id": 18,
+    "name": "Puan Ropui (Size 62)",
+    "category": "heritage",
+    "price": 5000,
+    "color": "Black / Gold / Green",
+    "size": "Size 62",
+    "image": "images/p18.jpg",
+    "desc": "Ceremonial Puan Ropui in Size 62 with intricate gold and green bands."
+  },
+  {
+    "id": 19,
+    "name": "Puanchei Zehkim",
+    "category": "heritage",
+    "price": 5000,
+    "color": "Red / Black / White",
+    "size": "Standard",
+    "image": "images/p19.jpg",
+    "desc": "Classic Mizo-inspired Puanchei Zehkim weave with crisp contrast."
+  },
+  {
+    "id": 20,
+    "name": "Puan Ropui (Size 63)",
+    "category": "heritage",
+    "price": 5000,
+    "color": "Crimson / Black",
+    "size": "Size 63",
+    "image": "images/p20.jpg",
+    "desc": "Ceremonial Puan Ropui in Size 63 with rich crimson weave."
+  },
+  {
+    "id": 21,
+    "name": "Lime Puan & Top Combo (3XL)",
+    "category": "combo",
+    "price": 6000,
+    "color": "Lime Green",
+    "size": "3XL",
+    "image": "images/p21.jpg",
+    "desc": "Coordinated lime green Puan and tailored top combo in 3XL."
+  },
+  {
+    "id": 22,
+    "name": "Charcoal Puan & Top Combo (XL)",
+    "category": "combo",
+    "price": 6000,
+    "color": "Charcoal Olive",
+    "size": "XL",
+    "image": "images/p22.jpg",
+    "desc": "Coordinated charcoal olive Puan and top set in XL."
+  },
+  {
+    "id": 23,
+    "name": "Cream Puan & Top Combo (L)",
+    "category": "combo",
+    "price": 6000,
+    "color": "Cream",
+    "size": "L",
+    "image": "images/p23.jpg",
+    "desc": "Elegant cream Puan and matching top combo in L."
+  },
+  {
+    "id": 24,
+    "name": "Sage Rose Combo (L, Chest 38)",
+    "category": "combo",
+    "price": 6000,
+    "color": "Sage Green",
+    "size": "L (Chest 38)",
+    "image": "images/p24.jpg",
+    "desc": "Sage green Puan and rose-accented top combo (Chest 38)."
+  },
+  {
+    "id": 25,
+    "name": "Indigo Kuttah Puan",
+    "category": "premium",
+    "price": 7000,
+    "color": "Indigo Blue",
+    "size": "Standard",
+    "image": "images/p25.jpg",
+    "desc": "Premium indigo Kuttah weave Puan with heirloom craftsmanship."
+  },
+  {
+    "id": 26,
+    "name": "Ivory Thilchhah Heirloom Puan",
+    "category": "premium",
+    "price": 7000,
+    "color": "Ivory",
+    "size": "Standard",
+    "image": "images/p26.jpg",
+    "desc": "Heirloom ivory Thilchhah Puan with dense ceremonial texture."
+  },
+  {
+    "id": 27,
+    "name": "Navy Rose Heirloom Puan",
+    "category": "premium",
+    "price": 7000,
+    "color": "Navy Blue",
+    "size": "Standard",
+    "image": "images/p27.jpg",
+    "desc": "Deep navy heirloom Puan featuring refined rose motifs."
+  },
+  {
+    "id": 28,
+    "name": "Royal Blue Kuttah Puan",
+    "category": "premium",
+    "price": 7000,
+    "color": "Royal Blue",
+    "size": "Standard",
+    "image": "images/p28.jpg",
+    "desc": "Statement royal blue Kuttah Puan for special occasions."
+  },
+  {
+    "id": 29,
+    "name": "Burgundy Heirloom Puan",
+    "category": "premium",
+    "price": 7000,
+    "color": "Burgundy",
+    "size": "Standard",
+    "image": "images/p29.jpg",
+    "desc": "Rich burgundy heirloom Puan with gold-toned weave accents."
+  },
+  {
+    "id": 30,
+    "name": "Mauve Beige Heirloom Puan",
+    "category": "premium",
+    "price": 7000,
+    "color": "Mauve Beige",
+    "size": "Standard",
+    "image": "images/p30.jpg",
+    "desc": "Understated mauve beige heirloom Puan with soft luster."
+  },
+  {
+    "id": 31,
+    "name": "Bottle Green Heirloom Puan",
+    "category": "premium",
+    "price": 7000,
+    "color": "Bottle Green",
+    "size": "Standard",
+    "image": "images/p31.jpg",
+    "desc": "Deep bottle green heirloom Puan crafted for lasting elegance."
+  },
+  {
+    "id": 32,
+    "name": "Moss Green Heirloom Puan",
+    "category": "premium",
+    "price": 7000,
+    "color": "Moss Green",
+    "size": "Standard",
+    "image": "images/p32.jpg",
+    "desc": "Natural moss green heirloom Puan with traditional borders."
+  }
+]
