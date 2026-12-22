@@ -204,6 +204,6 @@ footer {
 
 
 /* Soft brand logo beneath the heritage category heading */
-.heritage-heading { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; min-height: clamp(180px, 24vw, 280px); padding: 24px; overflow: hidden; border-radius: 14px; }
-.heritage-heading .eyebrow { position: relative; z-index: 1; margin: 0; text-align: center; text-shadow: 0 2px 8px rgba(0,0,0,.55); }
-.heritage-watermark { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: 100%; object-fit: contain; object-position: center; opacity: .28; filter: none; pointer-events: none; }
+.heritage-heading { position: relative; display: block; width: 100%; overflow: visible; }
+.heritage-heading .eyebrow { position: relative; z-index: 1; margin: 0; }
+.heritage-watermark { position: absolute; z-index: 0; top: 50%; left: 50%; transform: translate(-50%, -50%); display: block; width: 100%; max-width: 100%; height: auto; max-height: 300px; object-fit: contain; object-position: center; opacity: .28; filter: none; pointer-events: none; }
