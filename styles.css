@@ -201,3 +201,8 @@ footer {
 /* Official Storefront banner */
 .storefront-banner-wrap { display: grid; gap: 12px; }
 .storefront-banner { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 16px; border: 1px solid var(--border); }
+
+
+/* Soft brand logo beneath the heritage category heading */
+.heritage-heading { display: flex; flex-direction: column; align-items: flex-start; gap: 7px; }
+.heritage-watermark { display: block; width: clamp(100px, 22vw, 170px); max-height: 74px; object-fit: contain; object-position: left center; opacity: .22; filter: saturate(.75); pointer-events: none; }
