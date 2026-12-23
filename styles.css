@@ -220,3 +220,33 @@ footer {
 #productGrid .card-actions { flex-wrap:wrap; }
 @media (max-width:900px) { .benefit-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:520px) { .benefit-grid { grid-template-columns:1fr; } #wishlistToggle { padding:8px 10px; font-size:.8rem; } }
+
+
+/* Modern checkout payment selection */
+.payment-section { display:grid; gap:12px; margin-top:8px; padding:16px; border:1px solid var(--border); border-radius:18px; background:linear-gradient(145deg,#fff 0%,#fbf6ef 100%); }
+.payment-heading { display:grid; gap:3px; }
+.payment-kicker { color:var(--accent); font-size:.66rem; font-weight:700; letter-spacing:.14em; }
+.payment-heading > strong { font-family:'Cormorant Garamond',Georgia,serif; font-size:1.35rem; }
+.payment-heading small,.payment-copy small,.payment-instructions small { color:var(--muted); font-size:.77rem; line-height:1.45; }
+.payment-options { display:grid; gap:9px; }
+.payment-option { position:relative; display:flex; align-items:center; gap:11px; padding:12px; border:1px solid var(--border); border-radius:13px; background:#fff; cursor:pointer; transition:.2s ease; }
+.payment-option:hover { border-color:var(--gold); transform:translateY(-1px); }
+.payment-option.selected { border-color:var(--accent); box-shadow:0 0 0 2px #7a232615; background:#fffaf7; }
+.payment-option input { position:absolute; opacity:0; pointer-events:none; }
+.payment-icon { display:grid; place-items:center; width:38px; height:38px; flex:0 0 38px; border-radius:12px; font-weight:800; font-size:1.1rem; }
+.cod-icon { color:var(--accent); background:#f4e9dc; }
+.bkash-icon { color:#fff; background:#d12070; font-family:Arial,sans-serif; }
+.payment-copy { display:grid; flex:1; gap:2px; }
+.payment-copy strong { font-size:.88rem; }
+.payment-check { display:grid; place-items:center; width:21px; height:21px; border:1px solid var(--border); border-radius:50%; color:transparent; font-size:.75rem; }
+.payment-option.selected .payment-check { background:var(--accent); border-color:var(--accent); color:#fff; }
+.payment-instructions { display:grid; gap:9px; padding:13px; border:1px dashed #d12070; border-radius:13px; background:#fff7fb; }
+.payment-instructions[hidden] { display:none; }
+.payment-instructions > div:first-child { display:grid; gap:2px; }
+.payment-instructions > div:first-child strong { font-size:.88rem; }
+.bkash-number-row { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:9px 11px; border-radius:10px; background:#fff; }
+.bkash-number-row strong { font-size:1.08rem; letter-spacing:.04em; }
+.payment-footnote { color:var(--muted); font-size:.72rem; line-height:1.5; }
+.payment-footnote span { margin-right:4px; }
+#orderForm > button[type="submit"] { min-height:46px; font-weight:700; box-shadow:0 8px 18px #1b6b4620; }
+@media (max-width:420px) { .payment-section { padding:12px; } .bkash-number-row { align-items:flex-start; flex-direction:column; } .bkash-number-row button { width:100%; } }
