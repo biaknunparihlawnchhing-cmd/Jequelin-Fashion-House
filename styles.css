@@ -202,3 +202,21 @@ footer {
 .storefront-banner-wrap { display: grid; gap: 12px; }
 .storefront-banner { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 16px; border: 1px solid var(--border); }
 
+
+
+/* Added storefront features */
+.benefit-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+.benefit-card { background:var(--surface); border:1px solid var(--border); border-radius:18px; padding:22px; }
+.benefit-card > span { display:inline-grid; place-items:center; width:38px; height:38px; border-radius:50%; background:#F4EBDD; color:var(--accent); font-size:1.25rem; margin-bottom:12px; }
+.benefit-card h3 { font-family:'Cormorant Garamond',Georgia,serif; font-size:1.35rem; margin-bottom:6px; }
+.benefit-card p,.faq-list p { color:var(--muted); font-size:.92rem; }
+.faq-list { display:grid; gap:10px; max-width:900px; }
+.faq-list details { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:16px 18px; }
+.faq-list summary { cursor:pointer; font-weight:600; }
+.faq-list p { padding-top:10px; }
+.footer-note { margin-top:10px; color:#C8BEB2; font-size:.8rem; }
+.toast { position:fixed; left:50%; bottom:24px; transform:translate(-50%,20px); opacity:0; pointer-events:none; background:var(--ink); color:#fff; padding:11px 18px; border-radius:999px; z-index:100; transition:.25s ease; box-shadow:0 8px 24px #0002; }
+.toast.show { opacity:1; transform:translate(-50%,0); }
+#productGrid .card-actions { flex-wrap:wrap; }
+@media (max-width:900px) { .benefit-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:520px) { .benefit-grid { grid-template-columns:1fr; } #wishlistToggle { padding:8px 10px; font-size:.8rem; } }
