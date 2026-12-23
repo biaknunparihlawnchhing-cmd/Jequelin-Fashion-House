@@ -37,6 +37,7 @@ function getFilteredProducts() {
   let list = products.filter((p) => {
     const matchCat = activeCategory === "all" || p.category === activeCategory;
     const matchQuery = !q || `${p.name} ${p.color} ${p.size} ${p.category}`.toLowerCase().includes(q);
+    const matchSaved = !showingWishlist || wishlist.includes(p.id);
     return matchSaved && matchCat && matchQuery;
   });
   if (sort === "price-asc") list.sort((a, b) => a.price - b.price);
