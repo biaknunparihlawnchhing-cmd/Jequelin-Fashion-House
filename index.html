@@ -115,7 +115,7 @@
       <details><summary>How can I place an order?</summary><p>Select a product, add it to your bag, fill in your delivery details and choose “Confirm Order via WhatsApp”. Your order summary will open in WhatsApp.</p></details>
       <details><summary>How much is the delivery charge?</summary><p>The current website checkout shows ৳80 for Chattogram / Bandarban and ৳130 for Dhaka & nationwide delivery. Please confirm the final charge with us before payment.</p></details>
       <details><summary>Can I ask about size or product details?</summary><p>Yes. Contact us on WhatsApp at 01576535042 before placing your order.</p></details>
-      <details><summary>Which payment methods are shown?</summary><p>Cash on Delivery and bKash Send Money are available as checkout selections. For advance payment, confirm the payment instructions with the shop first.</p></details>
+      <details><summary>Which payment methods are shown?</summary><p>Choose Cash on Delivery or manual bKash Send Money at checkout. For bKash, send the amount to the displayed number and share the TrxID. Online card or automated gateway payments are not enabled.</p></details>
       <details><summary>How can I check order status?</summary><p>After sending your order on WhatsApp, contact the shop using the same number for confirmation and delivery updates.</p></details>
     </div>
   </section>
@@ -142,11 +142,34 @@
         <input id="custName" type="text" required placeholder="Full Name" />
         <input id="custPhone" type="tel" required placeholder="Mobile / WhatsApp Number" />
         <input id="custAddress" type="text" required placeholder="Full Delivery Address" />
-        <select id="paymentMethod">
-          <option value="Cash on Delivery">Cash on Delivery</option>
-          <option value="bKash (01828743098)">bKash Send Money (01828743098)</option>
-        </select>
-        <input id="trxId" type="text" placeholder="bKash TrxID (if paid in advance)" />
+        <div class="payment-section">
+          <div class="payment-heading">
+            <span class="payment-kicker">SECURE CHECKOUT</span>
+            <strong>Choose a payment method</strong>
+            <small>Select how you would like to pay for your order.</small>
+          </div>
+          <div class="payment-options">
+            <label class="payment-option selected">
+              <input type="radio" name="paymentMethod" value="Cash on Delivery" checked />
+              <span class="payment-icon cod-icon">৳</span>
+              <span class="payment-copy"><strong>Cash on Delivery</strong><small>Pay when your parcel arrives</small></span>
+              <span class="payment-check">✓</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="paymentMethod" value="bKash Send Money" />
+              <span class="payment-icon bkash-icon">b</span>
+              <span class="payment-copy"><strong>bKash Send Money</strong><small>Pay in advance using bKash</small></span>
+              <span class="payment-check">✓</span>
+            </label>
+          </div>
+          <div class="payment-instructions" id="bkashInstructions" hidden>
+            <div><span class="payment-kicker">MANUAL PAYMENT</span><strong>Send Money to this bKash number</strong></div>
+            <div class="bkash-number-row"><strong id="bkashNumberText">01828743098</strong><button class="btn btn-sm" type="button" onclick="copyBkashNumber()">Copy number</button></div>
+            <small>After sending the amount, enter the Transaction ID (TrxID) below. We will verify it when confirming your order on WhatsApp.</small>
+            <input id="trxId" type="text" placeholder="Enter bKash Transaction ID" />
+          </div>
+          <p class="payment-footnote"><span>🔒</span> Your order details are shared with our shop through WhatsApp. Online card payment is not enabled.</p>
+        </div>
         <button class="btn btn-wa" type="submit">Confirm Order via WhatsApp</button>
       </form>
     </aside>
