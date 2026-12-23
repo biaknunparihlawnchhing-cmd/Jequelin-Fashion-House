@@ -63,7 +63,8 @@ function renderProducts() {
           <div class="card-foot">
             <span class="price">${fmt(p.price)}</span>
             <div class="card-actions">
-              <button class="btn btn-sm" onclick="toggleWishlist(${p.id})" aria-label="Save ${p.name}">${wishlist.includes(p.id) ? "♥" : "♡"}</button>\r\n              <button class="btn btn-sm" onclick="openQuickView(${p.id})">View</button>
+              <button class="btn btn-sm" onclick="toggleWishlist(${p.id})" aria-label="Save ${p.name}">${wishlist.includes(p.id) ? "♥" : "♡"}</button>
+              <button class="btn btn-sm" onclick="openQuickView(${p.id})">View</button>
               <button class="btn btn-primary btn-sm" onclick="addToCart(${p.id})">Add</button>
             </div>
           </div>
@@ -73,7 +74,41 @@ function renderProducts() {
   }).join("");
 }
 
-function updateWishlistBadge() {\r\n  document.getElementById("wishlistCount").textContent = wishlist.length;\r\n  const filter = document.getElementById("wishlistFilter");\r\n  if (filter) filter.classList.toggle("active", showingWishlist);\r\n}\r\n\r\nfunction showToast(message) {\r\n  const toast = document.getElementById("toast");\r\n  toast.textContent = message;\r\n  toast.classList.add("show");\r\n  clearTimeout(showToast.timer);\r\n  showToast.timer = setTimeout(() => toast.classList.remove("show"), 2200);\r\n}\r\n\r\nfunction toggleWishlist(id) {\r\n  if (wishlist.includes(id)) {\r\n    wishlist = wishlist.filter((itemId) => itemId !== id);\r\n    showToast("Removed from saved items");\r\n  } else {\r\n    wishlist.push(id);\r\n    showToast("Added to saved items");\r\n  }\r\n  localStorage.setItem("jequelin_wishlist", JSON.stringify(wishlist));\r\n  updateWishlistBadge();\r\n  renderProducts();\r\n}\r\n\r\nfunction toggleWishlistView() {\r\n  showingWishlist = !showingWishlist;\r\n  updateWishlistBadge();\r\n  renderProducts();\r\n  document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });\r\n}\r\n\r\nfunction openQuickView(id) {
+function updateWishlistBadge() {
+  document.getElementById("wishlistCount").textContent = wishlist.length;
+  const filter = document.getElementById("wishlistFilter");
+  if (filter) filter.classList.toggle("active", showingWishlist);
+}
+
+function showToast(message) {
+  const toast = document.getElementById("toast");
+  toast.textContent = message;
+  toast.classList.add("show");
+  clearTimeout(showToast.timer);
+  showToast.timer = setTimeout(() => toast.classList.remove("show"), 2200);
+}
+
+function toggleWishlist(id) {
+  if (wishlist.includes(id)) {
+    wishlist = wishlist.filter((itemId) => itemId !== id);
+    showToast("Removed from saved items");
+  } else {
+    wishlist.push(id);
+    showToast("Added to saved items");
+  }
+  localStorage.setItem("jequelin_wishlist", JSON.stringify(wishlist));
+  updateWishlistBadge();
+  renderProducts();
+}
+
+function toggleWishlistView() {
+  showingWishlist = !showingWishlist;
+  updateWishlistBadge();
+  renderProducts();
+  document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+}
+
+function openQuickView(id) {
   const p = products.find((item) => item.id === id);
   if (!p) return;
   const fallback = makeFallbackDataUrl(p.name, p.color);
@@ -176,7 +211,8 @@ function submitOrder(e) {
   if (!cart.length) return alert("Please add at least one item first.");
 
   const name = document.getElementById("custName").value.trim();
-  const phone = document.getElementById("custPhone").value.trim();\r\n  if (!/^[+0-9\\s-]{8,16}$/.test(phone)) return alert("Please enter a valid phone number.");
+  const phone = document.getElementById("custPhone").value.trim();
+  if (!/^[+0-9\\s-]{8,16}$/.test(phone)) return alert("Please enter a valid phone number.");
   const address = document.getElementById("custAddress").value.trim();
   const payment = document.getElementById("paymentMethod").value;
   const trx = document.getElementById("trxId").value.trim();
@@ -196,7 +232,8 @@ function submitOrder(e) {
     `Delivery: ${fmt(delivery)}%0A` +
     `*Total: ${fmt(subtotal + delivery)}*`;
 
-  const orderWindow = window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, "_blank");\r\n  if (!orderWindow) alert("Please allow pop-ups to continue to WhatsApp.");
+  const orderWindow = window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, "_blank");
+  if (!orderWindow) alert("Please allow pop-ups to continue to WhatsApp.");
 }
 
 document.querySelectorAll(".chip").forEach((chip) => {
