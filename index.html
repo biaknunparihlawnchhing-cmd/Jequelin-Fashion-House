@@ -26,10 +26,13 @@
       <nav class="nav-links">
         <a href="#catalog">Collection</a>
         <a href="#about">About</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#faq">FAQ</a>
         <a href="https://www.facebook.com/share/1E8LLaENUE/" target="_blank" rel="noopener">Facebook</a>
       </nav>
       <div class="nav-actions">
         <a class="btn btn-wa" href="https://wa.me/8801576535042" target="_blank" rel="noopener">WhatsApp</a>
+        <button class="btn" id="wishlistToggle" onclick="toggleWishlistView()">♡ Saved (<span id="wishlistCount">0</span>)</button>
         <button class="btn btn-primary" onclick="openDrawer()">Bag (<span id="cartCount">0</span>)</button>
       </div>
     </div>
@@ -82,6 +85,7 @@
       <button class="chip" data-cat="heritage">Puan Ropui / Zehkim (৳5,000)</button>
       <button class="chip" data-cat="combo">Puan + Top Combos (৳6,000)</button>
       <button class="chip" data-cat="premium">Premium (৳7,000)</button>
+      <button class="chip" id="wishlistFilter" type="button" onclick="toggleWishlistView()">♡ Saved items</button>
       <input class="search-input" id="searchInput" type="search" placeholder="Search color, size, style..." />
       <select class="sort-select" id="sortSelect">
         <option value="default">Sort: Featured</option>
@@ -92,6 +96,31 @@
 
     <div class="grid" id="productGrid"></div>
   </section>
+
+  <section class="section info-section" id="why-us">
+    <div class="section-head">
+      <div><div class="eyebrow" style="color:var(--accent);margin:0;">The Jequelin Promise</div><h2>A Thoughtful Shopping Experience</h2></div>
+    </div>
+    <div class="benefit-grid">
+      <article class="benefit-card"><span>✦</span><h3>Heritage Collection</h3><p>Explore Bawm and Mizo-inspired Puan, shawl and traditional sets in one place.</p></article>
+      <article class="benefit-card"><span>♡</span><h3>Easy WhatsApp Ordering</h3><p>Add your favourites to the bag and send your order details directly through WhatsApp.</p></article>
+      <article class="benefit-card"><span>৳</span><h3>Clear Delivery Charges</h3><p>Delivery charge is shown in your bag before you confirm your order.</p></article>
+      <article class="benefit-card"><span>⌂</span><h3>Personal Assistance</h3><p>Contact us to confirm product details, size and availability before ordering.</p></article>
+    </div>
+  </section>
+
+  <section class="section info-section" id="faq">
+    <div class="section-head"><div><div class="eyebrow" style="color:var(--accent);margin:0;">Need to Know</div><h2>Frequently Asked Questions</h2></div></div>
+    <div class="faq-list">
+      <details><summary>How can I place an order?</summary><p>Select a product, add it to your bag, fill in your delivery details and choose “Confirm Order via WhatsApp”. Your order summary will open in WhatsApp.</p></details>
+      <details><summary>How much is the delivery charge?</summary><p>The current website checkout shows ৳80 for Chattogram / Bandarban and ৳130 for Dhaka & nationwide delivery. Please confirm the final charge with us before payment.</p></details>
+      <details><summary>Can I ask about size or product details?</summary><p>Yes. Contact us on WhatsApp at 01576535042 before placing your order.</p></details>
+      <details><summary>Which payment methods are shown?</summary><p>Cash on Delivery and bKash Send Money are available as checkout selections. For advance payment, confirm the payment instructions with the shop first.</p></details>
+      <details><summary>How can I check order status?</summary><p>After sending your order on WhatsApp, contact the shop using the same number for confirmation and delivery updates.</p></details>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer(event)">
     <aside class="drawer" onclick="event.stopPropagation()">
@@ -131,7 +160,7 @@
     <div class="footer-inner">
       <div>
         <h3>JEQUELIN FASHION HOUSE</h3>
-        <p>Tradition. Style. Elegance. Handwoven Bawm & Mizo Puan collections.</p>
+        <p>Tradition. Style. Elegance. A curated collection of Bawm & Mizo Puan and traditional sets.</p>\r\n        <p class="footer-note">Product photos and availability may vary. Please confirm details before payment.</p>
       </div>
       <div>
         <h3>Contact & Payment</h3>
