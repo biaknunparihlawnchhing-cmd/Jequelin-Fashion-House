@@ -60,7 +60,7 @@ function renderProducts() {
         </div>
         <div class="card-body">
           <div class="card-title">${p.name}</div>
-          <div class="card-meta">${p.color} · ${p.size}</div>
+          <div class="card-meta">${p.color}${p.size ? ` · ${p.size}` : ""}</div>
           <div class="card-foot">
             <span class="price">${fmt(p.price)}</span>
             <div class="card-actions">
@@ -122,7 +122,7 @@ function openQuickView(id) {
       <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.9rem;">${p.name}</h3>
       <div class="price" style="font-size:1.3rem;">${fmt(p.price)}</div>
       <p style="color:var(--muted);font-size:0.94rem;">${p.desc}</p>
-      <p style="font-size:0.88rem;"><strong>Color:</strong> ${p.color}<br><strong>Size:</strong> ${p.size}</p>
+      <p style="font-size:0.88rem;"><strong>Color:</strong> ${p.color}${p.size ? `<br><strong>Size:</strong> ${p.size}` : ""}</p>
       <div style="display:flex;gap:10px;margin-top:auto;">
         <button class="btn btn-primary" onclick="addToCart(${p.id});closeModal();">Add to Bag</button>
         <button class="btn" onclick="closeModal()">Close</button>
@@ -143,7 +143,7 @@ function addToCart(id) {
   if (!p) return;
   const found = cart.find((item) => item.id === id);
   if (found) found.qty += 1;
-  else cart.push({ id: p.id, name: p.name, price: p.price, size: p.size, qty: 1 });
+  else cart.push({ id: p.id, name: p.name, price: p.price, size: p.size || "", qty: 1 });
   saveCart();
   openDrawer();
 }
@@ -191,7 +191,7 @@ function renderCart() {
       <div class="cart-item">
         <div>
           <div style="font-weight:600;font-size:0.92rem;">${item.name}</div>
-          <div style="font-size:0.8rem;color:var(--muted);">${item.size} · ${fmt(item.price)}</div>
+          <div style="font-size:0.8rem;color:var(--muted);">${item.size ? `${item.size} · ` : ""}${fmt(item.price)}</div>
         </div>
         <div class="qty-box">
           <button onclick="changeQty(${item.id}, -1)">-</button>
@@ -245,7 +245,7 @@ function submitOrder(e) {
   const delivery = zone === "inside" ? 80 : 130;
   const subtotal = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
 
-  const lines = cart.map((i, idx) => `${idx + 1}. ${i.name} (${i.size}) x${i.qty} = ${fmt(i.price * i.qty)}`).join("%0A");
+  const lines = cart.map((i, idx) => `${idx + 1}. ${i.name}${i.size ? ` (${i.size})` : ""} x${i.qty} = ${fmt(i.price * i.qty)}`).join("%0A");
   const msg =
     `*JEQUELIN FASHION HOUSE - Order*%0A` +
     `Name: ${encodeURIComponent(name)}%0A` +
