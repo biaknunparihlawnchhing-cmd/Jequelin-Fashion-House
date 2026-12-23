@@ -207,6 +207,30 @@ function renderCart() {
   document.getElementById("totalText").textContent = fmt(subtotal + delivery);
 }
 
+function updatePaymentOptions() {
+  const selected = document.querySelector('input[name="paymentMethod"]:checked');
+  const isBkash = selected && selected.value === "bKash Send Money";
+  document.querySelectorAll(".payment-option").forEach((option) => {
+    option.classList.toggle("selected", option.querySelector('input[type="radio"]').checked);
+  });
+  document.getElementById("bkashInstructions").hidden = !isBkash;
+}
+
+async function copyBkashNumber() {
+  try {
+    await navigator.clipboard.writeText(BKASH_NUMBER);
+    showToast("bKash number copied");
+  } catch {
+    const field = document.createElement("textarea");
+    field.value = BKASH_NUMBER;
+    document.body.appendChild(field);
+    field.select();
+    document.execCommand("copy");
+    field.remove();
+    showToast("bKash number copied");
+  }
+}
+
 function submitOrder(e) {
   e.preventDefault();
   if (!cart.length) return alert("Please add at least one item first.");
@@ -249,5 +273,7 @@ document.getElementById("searchInput").addEventListener("input", renderProducts)
 document.getElementById("sortSelect").addEventListener("change", renderProducts);
 document.getElementById("deliveryZone").addEventListener("change", renderCart);
 document.getElementById("orderForm").addEventListener("submit", submitOrder);
+document.querySelectorAll('input[name="paymentMethod"]').forEach((input) => input.addEventListener("change", updatePaymentOptions));
+updatePaymentOptions();
 
 loadProducts();
