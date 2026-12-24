@@ -95,14 +95,15 @@ header {
   inset: 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  z-index: -1;
+  z-index: 0;
   pointer-events: none;
 }
 .hero-product-banner::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(30,18,16,.76), rgba(55,20,24,.62));
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(30,18,16,.58), rgba(55,20,24,.48));
 }
 .hero-product-banner img {
   width: 100%;
